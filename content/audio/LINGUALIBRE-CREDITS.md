@@ -263,6 +263,7 @@
 | Nigeria | en | Wodencafe — Lingua Libre (CC0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-Nigeria.wav |
 | Abuja | en | Vealhurl — Lingua Libre (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-Abuja.wav |
 | Nicaragua | en | Soundguys — Lingua Libre (CC0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Soundguys-Nicaragua.wav |
+| Managua | en | Vealhurl — Lingua Libre (CC BY 4.0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Vealhurl-Managua.wav |
 | Netherlands | en | Boredcookie — Lingua Libre (CC0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Boredcookie-Netherlands.wav |
 | Amsterdam | en | Flame, — Lingua Libre (CC0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Flame,_not_lame-Amsterdam.wav |
 | Norway | en | Wodencafe — Lingua Libre (CC0) | https://commons.wikimedia.org/wiki/File:LL-Q1860_(eng)-Wodencafe-Norway.wav |
